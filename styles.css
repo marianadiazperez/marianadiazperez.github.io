@@ -1,0 +1,31 @@
+/* Shared palette and layout for both pages */
+:root { --ink:#171F22; --cream:#FAF7EF; --blue:#748B91; --olive:#666B64; --graphite:#636467 }
+* { box-sizing:border-box }
+body { margin:0; background:var(--cream); color:var(--ink); font:1.05rem/1.65 'Segoe UI',sans-serif }
+header,footer,.hero,.experience,.group { padding-inline:max(6vw,calc((100vw - 1080px)/2)) }
+header,footer { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding-block:1rem; background:var(--ink); color:var(--cream) }
+a { color:inherit; text-underline-offset:.3em }
+a:focus-visible { outline:3px solid currentColor; outline-offset:4px }
+header a { text-decoration:none }
+nav { display:flex; flex-wrap:wrap; gap:1.3rem }
+nav a[aria-current],header a:hover { text-decoration:underline; text-decoration-thickness:2px }
+.signature,h1,h2,h3 { font-family:Georgia,serif }
+.signature { font-size:1.4rem }
+h1,h2,h3 { line-height:1.1; font-weight:normal; margin:0 }
+h1 { font-size:clamp(3.4rem,9vw,7.2rem); letter-spacing:-.055em }
+h2 { font-size:clamp(2rem,4vw,3rem) }
+h3 { font-size:1.65rem }
+.hero { background:var(--ink); color:var(--cream); padding-block:clamp(3rem,7vw,6rem); border-bottom:8px solid var(--blue) }
+.eyebrow { font-size:.8rem; text-transform:uppercase; letter-spacing:.12em; font-weight:650; margin:0 0 1rem }
+.intro { max-width:55ch; font-size:1.25rem }
+.button { display:inline-block; background:var(--cream); color:var(--ink); padding:.55rem 1.05rem; text-decoration:none }
+.years { margin-top:2rem }
+.experience,.group { padding-block:3rem }
+.group { display:grid; grid-template-columns:minmax(12rem,1fr) 2fr; gap:2rem; border-bottom:1px solid var(--graphite) }
+.group>div { border-left:2px solid var(--olive); padding-left:1.5rem }
+article+article { margin-top:2rem; padding-top:1.6rem; border-top:1px solid var(--graphite) }
+ul { padding-left:1.3rem; max-width:70ch }
+li+li { margin-top:.45rem }
+@media(max-width:680px){ .group { grid-template-columns:1fr; gap:1.4rem } }
+
+@media(max-width:540px){header{align-items:flex-start;flex-direction:column}header nav{gap:.9rem}}
