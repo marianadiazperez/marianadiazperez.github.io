@@ -1,5 +1,5 @@
 /* Shared palette and layout for both pages */
-:root { --ink:#171F22; --cream:#FAF7EF; --blue:#748B91; --olive:#666B64; --graphite:#636467 }
+:root { --ink:#171F22; --cream:#FFFBF4; --blue:#748B91; --olive:#666B64; --graphite:#636467 }
 * { box-sizing:border-box }
 body { margin:0; background:var(--cream); color:var(--ink); font:1.05rem/1.65 'Segoe UI',sans-serif }
 header,footer,.hero,.experience,.group { padding-inline:max(6vw,calc((100vw - 1080px)/2)) }
@@ -29,3 +29,4 @@ li+li { margin-top:.45rem }
 @media(max-width:680px){ .group { grid-template-columns:1fr; gap:1.4rem } }
 
 @media(max-width:540px){header{align-items:flex-start;flex-direction:column}header nav{gap:.9rem}}
+header nav { min-width:0; row-gap:.4rem }
