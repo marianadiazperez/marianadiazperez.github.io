@@ -1,51 +1,158 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projects | Mariana Diaz</title>
-  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #171f22;
+      color: #fffbf4;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    header {
+      border-bottom: 1px solid #636467;
+    }
+
+    nav,
+    main {
+      width: min(1140px, 92%);
+      margin-inline: auto;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 28px;
+      padding-block: 20px;
+    }
+
+    nav a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+      text-decoration: underline;
+      text-underline-offset: 6px;
+    }
+
+    main {
+      padding-block: 40px 72px;
+    }
+
+    h1 {
+      margin: 0 0 30px;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.1;
+    }
+
+    .project-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 44px 32px;
+    }
+
+    .project-gallery figure {
+      margin: 0;
+    }
+
+    .project-gallery a {
+      display: block;
+    }
+
+    .project-gallery img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+
+    .project-gallery a:hover img {
+      opacity: 0.85;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #fffbf4;
+      outline-offset: 5px;
+    }
+
+    figcaption {
+      margin-top: 12px;
+      font-size: clamp(1.15rem, 2vw, 1.5rem);
+    }
+
+    @media (max-width: 800px) {
+      .project-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .project-gallery {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+    }
+  </style>
 </head>
-<body id="top">
-<header><a class="signature" href="index.html">Mariana Diaz</a><nav aria-label="Main navigation">
-  <a href="index.html">Home</a>
-  <a href="projects.html" aria-current="page">Projects</a>
-  <a href="experience.html">Experience</a>
-  <a href="about.html">About Me</a></nav></header>
-<main><section class="hero"><h1>Projects</h1></section><section class="group"><h2>Electric race go-kart</h2><div><ul>
-  <li>Helped establish Detroit Mercy Motorsports and lead an eight-member team developing a battery-electric kart for the Purdue evGrandPrix as part of my honors thesis.</li>
-  <li>Coordinate battery sizing, motor and controller selection, and low-voltage requirements across the team.</li><li>Plan component purchases and subsystem tests while coordinating early design work on drive-by-wire steering, throttle, and braking.</li>
-</ul></div></section>
-<section class="group"><h2>Glove-controlled DEXI drone</h2><div><ul>
-  <li>Integrated a Sparton IMU, joystick, and flex sensor into a glove with my team. Hand movement commanded pitch and roll, while the joystick controlled throttle and yaw.</li>
-  <li>Translated digital compass readings into PX4 flight commands through ROS 2 nodes and tested a square flight path in Gazebo. Closing the glove triggered an emergency shutdown command.</li>
-  <li>Demonstrated the project to high school students through iDraw.</li>
-</ul></div></section>
-<section class="group"><h2>Magnetic wire-following robot</h2><div><ul>
-  <li>Designed and built a chassis with my ELEE 2510 team. We stepped a 12 V battery supply down to 5 V for the control electronics.</li>
-  <li>Used a microphone and op-amp circuit to detect and filter a clap signal. The Arduino Mini used that signal to start the wheels.</li>
-  <li>Used Hall effect sensors to follow the guide wire and a forward-facing ultrasonic sensor to brake one foot from an obstacle.</li>
-</ul></div></section>
-  <section class="group"><h2>PWM-to-voltage interface</h2><div><ul>
-  <li>Programmed a TM4C123G to vary PWM duty cycle and filtered the signal using a 16 k&Omega; resistor and a 1 &micro;F capacitor.</li>
-  <li>Measured average output voltage and ripple on an oscilloscope to evaluate the circuit as a potential motor-controller input.</li>
-</ul></div></section>
-  <section class="group"><h2>Vehicle handover simulation</h2><div><ul>
-  <li>Modeled a moving vehicle switching between cell towers in ns-3 to study video-like traffic.</li>
-  <li>Visualized the route in NetAnim and added FlowMonitor to collect flow-level statistics.</li>
-</ul></div></section>
-<section class="group"><h2>Pedestrian crossing research</h2><div><ul>
-  <li>Simulated a pedestrian waiting for a safe gap in fast-moving traffic, assuming perfect foresight of vehicle arrival times.</li>
-  <li>Tracked waiting time and the number of vehicles passing before a successful crossing under different traffic conditions.</li>
-</ul></div></section>
-<section class="group"><h2>FPGA stopwatch</h2><div><ul>
-  <li>Implemented a stopwatch in SystemVerilog on a Basys 3 FPGA board.</li>
-  <li>Used the 100 MHz system clock to keep time and display elapsed time on the four-digit seven-segment display.</li>
-</ul></div></section></main>
-<footer><a href="https://www.linkedin.com/in/mariana-diaz-perez/">LinkedIn</a> <a href="#top">Back to top &uarr;</a></footer>
-</body></html>
 
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </header>
 
+  <main>
+    <h1>Projects</h1>
 
+    <div class="project-gallery">
+      <figure>
+        <a href="projects/drone-glove.html">
+          <img src="images/drone_glove.jpg"
+               alt="View the Hand-Controlled DEXI Drone project">
+        </a>
+        <figcaption>Hand-Controlled DEXI Drone</figcaption>
+      </figure>
 
+      <figure>
+        <a href="projects/wire-following-robot.html">
+          <img src="images/Wirefollowingrobot.jpg"
+               alt="View the Wire-Following Robot project">
+        </a>
+        <figcaption>Wire-Following Robot</figcaption>
+      </figure>
 
+      <figure>
+        <a href="projects/fpga-clock.html">
+          <img src="images/FPGAClock.png"
+               alt="View the FPGA Clock project">
+        </a>
+        <figcaption>FPGA Clock</figcaption>
+      </figure>
+
+      <figure>
+        <a href="projects/house-project.html">
+          <img src="images/House_project.png"
+               alt="View the House Project">
+        </a>
+        <figcaption>House Project</figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>
