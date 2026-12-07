@@ -1,121 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Projects | Mariana Diaz</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: #171f22;
-      color: #fffbf4;
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.5;
-    }
-
-    header {
-      border-bottom: 1px solid #636467;
-    }
-
-    nav,
-    main {
-      width: min(1140px, 92%);
-      margin-inline: auto;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px 28px;
-      padding-block: 20px;
-    }
-
-    nav a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    nav a:hover,
-    nav a[aria-current="page"] {
-      text-decoration: underline;
-      text-underline-offset: 6px;
-    }
-
-    main {
-      padding-block: 40px 72px;
-    }
-
-    h1 {
-      margin: 0 0 30px;
-      font-size: clamp(2rem, 5vw, 3.25rem);
-      line-height: 1.1;
-    }
-
-    .project-gallery {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 44px 32px;
-    }
-
-    .project-gallery figure {
-      margin: 0;
-    }
-
-    .project-gallery a {
-      display: block;
-    }
-
-    .project-gallery img {
-      display: block;
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      object-fit: cover;
-    }
-
-    .project-gallery a:hover img {
-      opacity: 0.85;
-    }
-
-    a:focus-visible {
-      outline: 3px solid #fffbf4;
-      outline-offset: 5px;
-    }
-
-    figcaption {
-      margin-top: 12px;
-      font-size: clamp(1.15rem, 2vw, 1.5rem);
-    }
-
-    @media (max-width: 800px) {
-      .project-gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 520px) {
-      .project-gallery {
-        grid-template-columns: 1fr;
-        gap: 32px;
-      }
-    }
-  </style>
+  <title>Experience | Mariana Diaz</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
-<body>
-  <header>
-    <nav aria-label="Main navigation">
-      <a href="index.html">Home</a>
-      <a href="projects.html" aria-current="page">Projects</a>
-      <a href="experience.html">Experience</a>
-      <a href="about.html">About Me</a>
-    </nav>
-  </header>
-
+<body id="top">
+<header><a class="signature" href="index.html">Mariana Diaz</a><nav aria-label="Main navigation">
+  <a href="index.html">Home</a>
+  <a href="projects.html">Projects</a>
+  <a href="experience.html" aria-current="page">Experience</a>
+  <a href="about.html">About Me</a></nav></header>
   <main>
     <h1>Projects</h1>
 
@@ -153,5 +49,6 @@
       </figure>
     </div>
   </main>
-</body>
+<footer><a href="https://www.linkedin.com/in/mariana-diaz-perez/">LinkedIn</a> <a href="#top">Back to top &uarr;</a></footer>
+</body></html>
 </html>
