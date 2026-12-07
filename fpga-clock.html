@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FPGA Clock | Mariana Diaz</title>
+  <style>
+    body {
+      width: min(760px, 90%);
+      margin: 40px auto;
+      background: #fffbf4;
+      color: #171f22;
+      font: 1.1rem/1.6 Arial, Helvetica, sans-serif;
+    }
+    a { color: inherit; }
+    h1 { line-height: 1.15; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Project navigation">
+    <a href="../projects.html">← Back to Projects</a>
+  </nav>
+  <main>
+    <h1>FPGA Clock</h1>
+    <img src="../images/FPGAClock.png" alt="Basys 3 FPGA board displaying elapsed time on its four-digit display">
+    <h2>Project overview</h2>
+    <p>I built a digital stopwatch in SystemVerilog on a Basys 3 FPGA board. The four-digit seven-segment display shows elapsed time down to tenths of a second.</p>
+    <h2>Turning clock cycles into elapsed time</h2>
+    <p>The board runs at 100 MHz, so one tenth of a second corresponds to 10 million clock cycles. I used the board clock as the timing reference for the stopwatch and mapped the display signals to the FPGA pins using an XDC constraints file.</p>
+  </main>
+</body>
+</html>

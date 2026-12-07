@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wire-Following Robot | Mariana Diaz</title>
+  <style>
+    body {
+      width: min(760px, 90%);
+      margin: 40px auto;
+      background: #fffbf4;
+      color: #171f22;
+      font: 1.1rem/1.6 Arial, Helvetica, sans-serif;
+    }
+    a { color: inherit; }
+    h1 { line-height: 1.15; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Project navigation">
+    <a href="../projects.html">← Back to Projects</a>
+  </nav>
+  <main>
+    <h1>Wire-Following Robot</h1>
+    <img src="../images/Wirefollowingrobot.jpg" alt="Wire-following robot with its motors and sensor circuitry mounted on the chassis">
+    <h2>Project overview</h2>
+    <p>For ELEE 2510, my team built a robot that starts when it hears a clap, follows a magnetic guide wire, and brakes when an obstacle is within one foot.</p>
+    <h2>How the robot followed the wire</h2>
+    <p>A microphone and op-amp circuit sent the clap signal to an Arduino Mini. Once the robot started moving, Hall effect sensors detected the magnetic field around the wire. The Arduino used those readings to steer, while a forward-facing ultrasonic sensor measured the distance to obstacles.</p>
+  </main>
+</body>
+</html>
