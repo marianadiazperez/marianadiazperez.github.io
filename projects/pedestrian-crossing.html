@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedestrian Crossing Model | Mariana Diaz</title>
+  <style>
+    body { margin: 0; background: #fffbf4; color: #171f22; font: 1.1rem/1.65 Arial, sans-serif; }
+    header { background: #171f22; color: #fffbf4; border-bottom: 8px solid #748b91; }
+    .intro, main { width: min(88%, 760px); margin: auto; }
+    .intro { padding: 2rem 0 3rem; }
+    a { color: inherit; }
+    h1, h2 { font-family: Georgia, serif; line-height: 1.12; }
+    h1 { font-size: clamp(2.6rem, 7vw, 4.5rem); font-weight: 400; margin: 2rem 0 1rem; }
+    main { padding: 1.5rem 0 3rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="intro">
+      <a href="../projects.html">← Back to Projects</a>
+      <h1>Pedestrian Crossing Model</h1>
+      <p>How long does a pedestrian have to wait for a gap in fast-moving traffic?</p>
+    </div>
+  </header>
+  <main>
+    <h2>Modeling the crossing</h2>
+    <p>For this applied math project, I modeled a pedestrian waiting to cross a road. I assumed the pedestrian knew exactly when each approaching vehicle would reach the crossing. That let me focus on how the timing of traffic affects the wait.</p>
+    <h2>The math behind a gap</h2>
+    <p>The time between two vehicles is the second vehicle’s arrival time minus the first vehicle’s arrival time. For example, if one passes at 10 seconds and the next passes at 14 seconds, the gap is 4 seconds. A pedestrian who needs 5 seconds to cross would have to let that gap pass. These numbers illustrate the calculation.</p>
+    <h2>What I measured</h2>
+    <p>In the simulation, I tracked how long the pedestrian waited and how many vehicles passed before a crossing opportunity appeared. Comparing both measures matters because the same number of vehicles can pass close together or far apart. Their spacing determines when a long enough gap first appears.</p>
+  </main>
+</body>
+</html>
