@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Electric Race Kart | Mariana Diaz</title>
+  <style>
+    body {
+      width: min(760px, 90%);
+      margin: 40px auto;
+      background: #fffbf4;
+      color: #171f22;
+      font: 1.1rem/1.6 Arial, Helvetica, sans-serif;
+    }
+    a { color: inherit; }
+    h1, h2 { line-height: 1.15; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <nav aria-label="Project navigation">
+    <a href="../projects.html">← Back to Projects</a>
+  </nav>
+  <main>
+    <h1>Electric Race Kart</h1>
+    <p>As captain of Detroit Mercy Motorsports, I lead an eight-member interdisciplinary team developing a battery-electric kart for the Purdue evGrandPrix. The kart is our senior design project and part of my honors thesis research. We started with a Top Kart Dreamer X5 chassis and are working through how the battery, motor, controller, and driver controls will fit together.</p>
+    <img src="../images/gokart.jpg" alt="Detroit Mercy Motorsports electric kart project">
+
+    <h2>My role as team captain</h2>
+    <p>Before we had a team, I kept bringing the idea of a competitive motorsports capstone to faculty and staff. Once the project got underway, my role shifted from advocating for the opportunity to helping eight people work toward the same vehicle.</p>
+    <p>I help define what each subsystem needs to do, assign tasks, and coordinate milestones. One example is motor selection. The motor affects which controller we can use, and both choices depend on the voltage and current our battery can supply. I bring those decisions back to the team so the people working on battery sizing and driver controls can plan around the same requirements.</p>
+    <p>I also coordinate the work that happens outside the lab. That includes requesting formal supplier quotes for university purchasing and reaching out to potential sponsors. Getting a price for the motor and controller together helps us weigh a compatible set of components against our budget before committing to a purchase.</p>
+    <img src="../images/gokartscenic.jpg" alt="Another view of the Detroit Mercy Motorsports kart" loading="lazy">
+
+    <h2>Motor control and drive-by-wire testing</h2>
+    <p>For the drive-by-wire portion of my coursework, I’ve been working on how to turn a control input into a voltage command for a motor controller. I programmed a Tiva TM4C123G to read an analog input and adjust the duty cycle of a PWM output. A resistor and capacitor smooth those pulses into a voltage that changes with the command.</p>
+    <p>So far, I’ve tested the interface on the bench. I used an oscilloscope to check the average output voltage and measure the ripple that remained after filtering. The next step is to verify the controller’s input requirements before testing the interface with the controller.</p>
+  </main>
+</body>
+</html>
