@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hand-Controlled DEXI Drone | Mariana Diaz</title>
+  <style>
+    body {
+      width: min(760px, 90%);
+      margin: 40px auto;
+      background: #171f22;
+      color: #fffbf4;
+      font: 1.1rem/1.6 Arial, Helvetica, sans-serif;
+    }
+
+    a { color: inherit; }
+    h1 { line-height: 1.15; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+
+<body>
+  <nav aria-label="Project navigation">
+    <a href="../projects.html">← Back to Projects</a>
+  </nav>
+
+  <main>
+    <h1>Hand-Controlled DEXI Drone</h1>
+    <img src="../images/drone_glove.jpg" alt="Drone control glove">
+
+    <h2>Project overview</h2>
+    <p>
+      For our Hardware and Software Integration course, my team worked
+      on controlling a DEXI drone through hand motion. We used a Sparton
+      inertial measurement unit to translate the tilt of the glove into
+      pitch and roll commands.
+    </p>
+
+    <h2>How the glove worked</h2>
+    <p>
+      We added a joystick for throttle control and a flex sensor so the
+      operator could trigger an emergency shutdown by closing their hand.
+      An Arduino Mega read the joystick and flex sensor inputs, and we
+      tested the drone controls using ROS 2 and PX4.
+    </p>
+  </main>
+</body>
+</html>
