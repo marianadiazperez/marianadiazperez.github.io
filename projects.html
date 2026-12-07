@@ -74,6 +74,48 @@
       grid-template-columns: 1fr;
     }
   }
+.projects-intro {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: clamp(4rem, 7vw, 7rem) 0 clamp(4rem, 8vw, 8rem);
+  background: #171f22;
+  color: #fffbf4;
+  border-bottom: 8px solid #748b91;
+}
+
+.projects-intro-inner {
+  width: 88%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.projects-intro h1 {
+  margin: 0;
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3.5rem, 8vw, 7rem);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+}
+
+.projects-intro p {
+  max-width: 52ch;
+  margin: 1.5rem 0 0;
+  color: inherit;
+  font-size: clamp(1.1rem, 2vw, 1.4rem);
+  line-height: 1.6;
+}
+
+.projects-intro + main {
+  box-sizing: border-box;
+  width: 88%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(2rem, 4vw, 4rem) 0 4rem;
+}    
 </style>
 </head>
 <body id="top">
@@ -82,6 +124,15 @@
   <a href="projects.html">Projects</a>
   <a href="experience.html" aria-current="page">Experience</a>
   <a href="about.html">About Me</a></nav></header>
+  <section class="projects-intro" aria-labelledby="projects-title">
+  <div class="projects-intro-inner">
+    <h1 id="projects-title">Projects</h1>
+    <p>
+      From an electric race kart to a hand-controlled drone, these are
+      some of the systems I’ve helped design, build, and test.
+    </p>
+  </div>
+</section>
   <main>
     <h1>Projects</h1>
 
